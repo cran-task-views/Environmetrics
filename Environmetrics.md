@@ -552,6 +552,9 @@ tracking data under *Moving objects, trajectories*.
   to decompose time series into abrupt changes, trend, and seasonality and
   can be used for changepoint detection, time series decomposition, and
   nonlinear trend analysis.
+- The `r pkg("sptrends")` package provides statistical inference for temporal
+  trends in gridded environmental time series, addressing serial correlation,
+  spatial dependence and multiple testing. 
 
 Additionally, a fuller description of available packages for time series
 analysis can be found in the `r view("TimeSeries")` task
