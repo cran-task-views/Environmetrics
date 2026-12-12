@@ -647,6 +647,10 @@ Several packages related to the field of climatology.
     spatial multi-site stochastic generation of daily time series of
     temperature and precipitation making use of Vector Autoregressive
     Models.
+- `r pkg("readnoaa")` provides access to NOAA climate and weather data via the
+    NCEI Data Service API, including daily observations, monthly and annual
+    summaries, and 30-year climate normals, with functions to find stations by
+    location or name. No API key is required.
 
 #### Palaeoecology and stratigraphic data
 
