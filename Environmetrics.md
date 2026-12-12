@@ -647,6 +647,8 @@ Several packages related to the field of climatology.
     spatial multi-site stochastic generation of daily time series of
     temperature and precipitation making use of Vector Autoregressive
     Models.
+- `r pkg("climatekit")` computes the ETCCDI and ET-SCI climate indices,
+    including drought and heatwave measures, from daily station data.
 
 #### Palaeoecology and stratigraphic data
 
